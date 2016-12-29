@@ -6,5 +6,7 @@ A complete RORI chain needs 4 things:
 
 1. An **entry point** is a application which get commands from an user and send it to `rori_server`. For example, a chat where the entry point reads what users says.
 2. An **endpoint** is a application which performs actions requested by RORI. For example, it can execute a shell command or write something in a chat.
-2. A **module** is a script activated when a condition is fulfilled and send actions for endpoints to RORI.
-2. The **rori\_server** which get data from entries, call modules, and send data to endpoints.
+3. A **module** is a script activated when a condition is fulfilled and send actions for endpoints to RORI.
+4. The **rori\_server** which get data from entries, call modules, and send data to endpoints.
+
+In this wiki, you can have informations to create your own nodes (module, entry point or endpoint).
