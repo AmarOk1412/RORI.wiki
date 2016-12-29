@@ -3,7 +3,7 @@ A module is a python3 script which is activated when a condition is fulfilled. T
 
 
 # rori library
-rori is a little python3 library which helps you to create modules.
+_rori_ is a little python3 library which helps you to create modules.
 
 ## Description
 In this library you can found some useful objects:
