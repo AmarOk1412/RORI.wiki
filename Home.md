@@ -2,7 +2,7 @@ RORI is a modulable open-source chatterbot under WTFPL. The first version was wr
 
 A complete RORI chain needs 4 things:
 
-%TODO IMG
+![processus](https://github.com/AmarOk1412/RORI/blob/master/rsc/process.png?raw=true)
 
 1. An **entry point** is a application which get commands from an user and send it to `rori_server`. For example, a chat where the entry point reads what users says.
 2. An **endpoint** is a application which performs actions requested by RORI. For example, it can execute a shell command or write something in a chat.
