@@ -1,4 +1,4 @@
-RORI is a modulable open-source chatterbot under WTFPL. The first version was written in 2011 (2.0 in September 2012) and this is a repository for the third (and last) version (re-written in Rust with a new architecture).
+RORI is a modulable open-source chatterbot under [WTFPL](https://en.wikipedia.org/wiki/WTFPL#Version_2). The first version was written in 2011 (2.0 in September 2012) and this is a repository for the third (and last) version (re-written in Rust with a new architecture).
 
 A complete RORI chain needs 4 things:
 
