@@ -22,7 +22,7 @@ A message between 2 nodes is represented by a json object:
 All communication must be secured. Or the server will not process the message send by the entry point.
 
 ## rori\_utils
-A rust library exists in order to facilitate the programming of an entry point. You can read the dedicated [repository](https://github.com/AmarOk1412/rori_utils).
+A rust library exists in order to facilitate the programming of an entry point. You can read the README.md in the dedicated [repository](https://github.com/AmarOk1412/rori_utils).
 
 
 # Configuration
