@@ -34,6 +34,10 @@ By the way, when you start your endpoint, you need to send a `register` RORIData
 
 # Examples
 
+## rori_utils
+
+A rust library exists in order to facilitate the programming of an endpoint. You can read the [README.md](https://github.com/AmarOk1412/rori_utils) in the dedicated repository.
+
 ## Complete examples
 [Desktop Endpoint](https://github.com/AmarOk1412/rori_desktop_endpoint) is an endpoint which executes shell commands and start/stop music (understand _shell_ and _music_ datatypes)
 [Irc Entry](https://github.com/AmarOk1412/irc_entry_module) is an endpoint which writes on an IRC channel what `rori_server` send (understand _text_ datatype).
@@ -60,6 +64,3 @@ For example, this is the configuration file of [Desktop Endpoint](https://github
  ]
 }
 ```
-
-# TODO
-The _rori\_utils_ library will contains an Endpoint object to facilitate the writing of an endpoint in Rust.
