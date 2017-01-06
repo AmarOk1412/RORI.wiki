@@ -8,3 +8,4 @@
 8. [ ] Improve Discord bot
 9. [ ] Complex modules with interaction example: user: Send a mail to mom RORI: Ok what do i write to mom? Me: Wait! How much is secured? RORI: All I receive and send is encrypted. You can read... So, what do i write to mom? Me: Send "visio samedi ?"
 10. [ ] Twitter Bot
+11. [ ] Encrypt between client->RORI & RORI->endpoint
