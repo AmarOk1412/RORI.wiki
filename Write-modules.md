@@ -146,37 +146,7 @@ sentences = """{
 ```
 Here, we can describe some sentences in different languages.
 
-## TODO
-For now, the code calling a module is a little bit dirty. We must write in the script file these lines:
-```python
-# TODO, in the future, RORI will have to do this in Rust
-if len(sys.argv) == 5:
-    author = sys.argv[1][1:-1]
-    content = sys.argv[2][1:-1]
-    client = sys.argv[3][1:-1]
-    datatype = sys.argv[4][1:-1]
-    sentences = """{
-      "playMusic": {
-        "en":"Music!",
-        "fr_FR":"Musique !"
-      },
-      "cant": {
-        "en":"I can't detect endpoint for music command",
-        "fr_FR":"Je ne trouve pas de sortie pour la musique..."
-      },
-      "later": {
-        "en":"No, I don't want some music for now.",
-        "fr_FR":"nope, j'ai pas envie de musique pour le moment."
-      }
-     }
-    """
-    m = Module(sentences)
-    m.process(RORIData(author=author, content=content, client=client, datatype=datatype, secret=""))
-    print(m.continue_processing())
-else:
-    print("usage: python3 module.py author content client datatype")
-```
-It must be automatic.
+`self.sentences` is loaded from the `sentences` file in your module directory.
 
 # Enable your module
 Now, your module is written, you need to enable it in `rori_server`. When `rori_server` receives data from an entry point, a **datatype** is given. This **datatype** describes a set of modules which process this type of data. So, the server will call modules enabled in file `DATATYPE.json` (`text.json` if datatype = text). To enable your module you need to write in `DATATYPE.json`:
@@ -187,7 +157,7 @@ Now, your module is written, you need to enable it in `rori_server`. When `rori_
   "img":"the path of an image to describe the module",
   "enabled":true/false,
   "condition":"the condition to activate the module",
-  "path":"the path of your script in rori_modules/",
+  "path":"the path of your module in rori_modules/",
   "priority":the priority of your module,
   "deps":the dependencies of your module
 }
@@ -200,7 +170,7 @@ For example:
   "img":"rori_modules/music/music_launcher/_min.jpg",
   "enabled":true,
   "condition":"^(musi(c|que) ?!?)|((play|lance|joue).{1,30}(musi(c|que) ?!?))$",
-  "path":"music/music_launcher/module.py",
+  "path":"music/music_launcher/",
   "priority":0,
   "deps":[]
 }
@@ -208,7 +178,7 @@ For example:
 This is an example of a text module (the condition is a regex, so the module will be called if the regex match the content received).
 
 ## How your module will be called
-All modules with the same priority are called in parallel (will be... for now it's sequential). priority = 0 is the higher priority. Then when all modules are finished, the priority changes and it starts again.
+All modules with the same priority are called in parallel by priority (where priority = 0 is the higher priority). Then when all modules are finished, the priority changes and it starts again.
 
 ## TODO
 For now, dependencies between modules are not implemented. Moreover, the [website](https://github.com/AmarOk1412/RORI_www) will have a page to install new modules.
