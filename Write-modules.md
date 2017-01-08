@@ -40,9 +40,29 @@ get_localized_sentence(self, id, data)
 ```
 Get a sentence for current language.
 
+```python
+continue_action_if(self, key, percentage, factor=20)
+```
+Return a boolean to decide if RORI want to continue this action.
+
+```python
+set_awaiting(self, module_name, user, question)
+```
+Add a module awaiting.
+
+```python
+is_awaiting(self, user)
+```
+get the awaiting question.
+
+```python
+remove_awaiting(self, user)
+```
+remove all awaiting modules.
+
 ### RORIData
 
-To create a RORIData object (see **entry point** wiki page)
+To create a RORIData object (see **entry point** wiki page) or use `create_data_from_json(str_json)`
 
 ### RORIEmotions
 
