@@ -21,6 +21,11 @@ getClientFor(self, user, datatype)
 Get current endpoints compatible with the given datatype for a given user.
 
 ```python
+reprocess(self, data)
+```
+Send data to process to RORI.
+
+```python
 send(self, destination, data)
 ```
 Send data (a RORIData string) to endpoint at id destination.
