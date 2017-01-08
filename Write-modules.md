@@ -23,7 +23,7 @@ Get current endpoints compatible with the given datatype for a given user.
 ```python
 reprocess(self, data)
 ```
-Send data to process to RORI.
+Send data to process to RORI. **WARNING:**, this function will finish when RORI have finish to process this data, so it can be long.
 
 ```python
 send(self, destination, data)
