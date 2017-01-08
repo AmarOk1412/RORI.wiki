@@ -1,5 +1,5 @@
 1. [x] better python module call (rust threads + call online modules)
-2. [ ] add python function self.rori.continue_action_if('happy')
+2. [x] add python function self.rori.continue_action_if('happy')
 3. [ ] register => be sure to be connected
 4. [ ] improve regex with word groups `(ouvre|lance|run|exec|open).{0,30}--LOGICIEL-- function/repliques/execSoft (stop|close|ferme|arrete).{0,30}--LOGICIEL-- function/repliques/stopSoft`
 5. [ ] Improve Discord bot
