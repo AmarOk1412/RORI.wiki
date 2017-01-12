@@ -31,9 +31,9 @@ send(self, destination, data)
 Send data (a RORIData string) to endpoint at id destination.
 
 ```python
-send_for_best_client(self, datatype, user, content)
+send_for_best_client(self, datatype, user, content, data_from=None)
 ```
-Send content (a RORIData string) to the best endpoint compatible with datatype for the given user.
+Send content (a RORIData string) to the best (where name=data_from or first one) endpoint compatible with datatype for the given user.
 
 ```python
 send_to_all_client(self, datatype, user, content, client)
