@@ -184,7 +184,11 @@ Now, your module is written, you need to enable it in `rori_server`. When `rori_
   "condition":"the condition to activate the module",
   "path":"the path of your module in rori_modules/",
   "priority":the priority of your module,
-  "deps":the dependencies of your module
+  "dependencies":{
+                  "return":"",
+                  "modules":"",
+                  "other_infos":""
+                 }
 }
 ```
 For example:
@@ -197,13 +201,26 @@ For example:
   "condition":"^(musi(c|que) ?!?)|((play|lance|joue).{1,30}(musi(c|que) ?!?))$",
   "path":"music/music_launcher/",
   "priority":0,
-  "deps":[]
+  "dependencies":{
+                  "return":"",
+                  "modules":"",
+                  "other_infos":""
+                 }
 }
 ```
 This is an example of a text module (the condition is a regex, so the module will be called if the regex match the content received).
 
+## Improve your regular expressions
+
+For text modules, you can improve a little bit your modules with words categories. In the source code of `rori_server`, you can find the *WordsManager* which is used in regex. For example, you can create the *wordsclassification* file which contains:
+```text
+blue:color
+red:color
+yellow:color
+orange:color
+orange:fruit
+```
+and if you write `$CAT(color)` in the condition to activate your module, it will be replaced by `(blue|red|yellow|orange)`. You can also add and remove words from this file from a python module with `add_word_to_category(self, category, word)` `rm_word_from_category(self, category, word)`
+
 ## How your module will be called
 All modules with the same priority are called in parallel by priority (where priority = 0 is the higher priority). Then when all modules are finished, the priority changes and it starts again.
-
-## TODO
-For now, dependencies between modules are not implemented. Moreover, the [website](https://github.com/AmarOk1412/RORI_www) will have a page to install new modules.
