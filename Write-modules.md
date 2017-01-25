@@ -75,6 +75,11 @@ rm_word_from_category(self, category, word)
 ```
 remove a word from a category
 
+```python
+is_word_in_category(self, category, word)
+```
+Test if a word is in a category (return a boolean)
+
 ### RORIData
 
 To create a RORIData object (see **entry point** wiki page) or use `create_data_from_json(str_json)`
