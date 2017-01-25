@@ -65,6 +65,16 @@ remove_awaiting(self, user)
 ```
 remove all awaiting modules.
 
+```python
+add_word_to_category(self, category, word)
+```
+add a word to a category
+
+```python
+rm_word_from_category(self, category, word)
+```
+remove a word from a category
+
 ### RORIData
 
 To create a RORIData object (see **entry point** wiki page) or use `create_data_from_json(str_json)`
